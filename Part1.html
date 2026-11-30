@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Information</title>
+</head>
+<body>
+
+    <h1 id="heading">Student Information</h1>
+
+    <p class="info">Name: Sajan Maharjan</p>
+    <p class="info">Age: 20</p>
+    <p class="info">College: Oxford College</p>
+
+    <button onclick="changeInfo()">Change Information</button>
+
+    <script>
+        // Select the heading using getElementById()
+        let heading = document.getElementById("heading");
+
+        // Select paragraphs using querySelectorAll()
+        let paragraphs = document.querySelectorAll(".info");
+
+        // Change heading text
+        heading.innerHTML = "My Profile";
+
+        // Change heading background colour
+        heading.style.backgroundColor = "yellow";
+
+        // Change paragraph text colour to blue
+        paragraphs.forEach(function(p) {
+            p.style.color = "blue";
+        });
+
+        // Function to change student information
+        function changeInfo() {
+            heading.innerHTML = "Student Information";
+
+            paragraphs[0].innerHTML = "Name: Ram Sharma";
+            paragraphs[1].innerHTML = "Age: 21";
+            paragraphs[2].innerHTML = "College: ABC College";
+        }
+    </script>
+
+</body>
+</html>

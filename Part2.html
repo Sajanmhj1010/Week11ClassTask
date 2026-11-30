@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Interactive Webpage</title>
+</head>
+<body>
+
+    <h1 id="heading" onclick="changeBackground()">
+        Welcome to JavaScript DOM
+    </h1>
+
+    <p id="paragraph">
+        I am learning DOM manipulation
+    </p>
+
+    <input type="text" id="name" placeholder="Enter your name">
+
+    <button onclick="submitName()">Submit</button>
+
+    <button onclick="changeColour()">Change Colour</button>
+
+    <button onclick="hideShow()">Hide/Show</button>
+
+    <script>
+        // Submit button function
+        function submitName() {
+            let name = document.getElementById("name").value;
+
+            document.getElementById("paragraph").innerHTML =
+                "Hello, " + name + "!";
+        }
+
+        // Change heading colour to red
+        function changeColour() {
+            document.getElementById("heading").style.color = "red";
+        }
+
+        // Hide or show paragraph
+        function hideShow() {
+            let paragraph = document.getElementById("paragraph");
+
+            if (paragraph.style.display === "none") {
+                paragraph.style.display = "block";
+            }
+            else {
+                paragraph.style.display = "none";
+            }
+        }
+
+        // Change background colour when heading is clicked
+        function changeBackground() {
+            document.body.style.backgroundColor = "lightblue";
+        }
+    </script>
+
+</body>
+</html>
